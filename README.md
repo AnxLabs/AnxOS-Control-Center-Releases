@@ -1,11 +1,13 @@
 <p align="center">
-  <img src="https://anxoscontrolcenter.org/assets/anxos-logo.png" alt="AnxOS logo" width="88">
+  <img src="https://anxoscontrolcenter.org/assets/anxhost-logo.png" alt="AnxHost logo" width="88">
 </p>
 
-<h1 align="center">AnxOS Control Center — Releases</h1>
+<h1 align="center">AnxHost Control Center — Releases</h1>
+
+<p align="center"><em>Formerly AnxOS Control Center. Earlier releases keep the name they were published under.</em></p>
 
 <p align="center">
-  Official downloads for <a href="https://anxoscontrolcenter.org">AnxOS Control Center</a>, published by AnxLabs.<br>
+  Official downloads for <a href="https://anxoscontrolcenter.org">AnxHost Control Center</a>, published by AnxLabs.<br>
   Installers, Linux packages, the headless Agent, checksums and updater metadata.
 </p>
 
@@ -38,7 +40,7 @@ Every release also publishes `SHA256SUMS`, a `.sha256` file for the Agent packag
 <!-- anxos-release:current:end -->
 
 > [!NOTE]
-> AnxOS Control Center is **Private Alpha**. It is tested with a small group of trusted users, it is not a public beta or a stable release, and bugs are expected between builds.
+> AnxHost Control Center is **Private Alpha**. It is tested with a small group of trusted users, it is not a public beta or a stable release, and bugs are expected between builds.
 
 ## Which file do I need?
 
@@ -73,7 +75,7 @@ The Linux `.deb`, the AppImage and the Agent `.deb` are not code-signed; check t
 
 ## Upgrading
 
-- **Windows:** run the new Setup over your current installation, or accept the update the app offers. Your servers, settings, backups, paired computers and the AnxOS Helper are kept.
+- **Windows:** run the new Setup over your current installation, or accept the update the app offers. Your servers, settings, backups, paired computers and the AnxHost Helper are kept.
 - **Linux desktop:** install the new `.deb` over the old one (`sudo apt install ./AnxOS-Control-Center-<version>.deb`), or replace the AppImage.
 - **Headless Agent:** install the new `AnxOS-Agent-<version>.deb`. Updating or restarting an Agent stops every server it runs, so back up and stop them from the app first, then start them again afterwards.
 
@@ -108,5 +110,5 @@ This repository only distributes official builds, checksums and updater metadata
 ---
 
 <p align="center">
-  <strong>AnxOS Control Center</strong> · <a href="https://anxoscontrolcenter.org">anxoscontrolcenter.org</a> · <a href="https://anxlabs.net">AnxLabs</a>
+  <strong>AnxHost Control Center</strong> · <a href="https://anxoscontrolcenter.org">anxoscontrolcenter.org</a> · <a href="https://anxlabs.net">AnxLabs</a>
 </p>
